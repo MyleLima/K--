@@ -1,0 +1,7 @@
+{
+  "name": "K-이 (K-E)",
+  "description": "A modern Korean-inspired affiliate platform for K-pop, fashion, and lifestyle products, connecting buyers with the best marketplaces.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
